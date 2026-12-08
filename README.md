@@ -42,13 +42,9 @@ FastCAD 提供了一套经过真实大型施工图验证的自主 2D CAD 底座�
 | **PyQt5 + Rust 双前端** | 同一无头内核，Rust 前端冷启动 **~437 ms** | Python 端（PyQt5+VTK）适合科研快速二开；Rust 端（egui+wgpu）适合轻量独立分发 |
 | **矢量所见即所得 PDF** | **0.2 s – 2.6 s**（73 MB 窗口导出） | SHX 矢量笔划直出，无字体替换；Qt 与 Rust 双前端输出像素级一致 |
 
-## 架构概览与 Python 二次开发示例
+## 架构概览
 
 FastCAD 采用严格解耦的**无头核心架构（Headless Core）**：`cad_core` 零 PyQt5 / 零 VTK 依赖，封装 `CadSession`、33 个 AutoCAD 兼容交互命令与 16 个领域服务，配备 30+ 自动化回归测试套件与严格不变量门禁（`DEVIN_LITE_STRICT=1`）。
-
-完整调用风格示例请参见本仓库 `demo_scripts/` 目录：
-- [demo_scripts/01_read_geometry_arrays.py](demo_scripts/01_read_geometry_arrays.py) —— 读取 NumPy SoA 平面几何数组与天正构件，对接 AI 审图管线
-- [demo_scripts/02_llm_gear_parametric_demo.py](demo_scripts/02_llm_gear_parametric_demo.py) —— 大模型生成参数化绘图脚本并通过 `LSA` 一键落图示例
 
 ## 试用版说明
 
