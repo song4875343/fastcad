@@ -1,0 +1,15 @@
+# 防止误提交私有源码、编译产物或测试图纸
+__pycache__/
+*.py[cod]
+*.pyd
+*.dll
+*.exe
+*.dwg
+*.dxf
+*.bak
+.venv/
+venv/
+dist/
+build/
+.DS_Store
+Thumbs.db
