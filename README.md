@@ -3,7 +3,7 @@
 > **不依赖 AutoCAD，不依赖外部 ODA** —— 面向高校智能建造、AI 审图、结构智能设计与国产工业软件研发的高性能 2D CAD 底座（原生支持 **DXF / DWG / 天正 T20**）。
 
 ![License](https://img.shields.io/badge/License-Commercial%20%2F%20Academic-0f2942)
-![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0284c7)
+![Platform](https://img.shields.io/badge/Platform-Win%20%7C%20Linux%20%7C%20macOS-0284c7)
 ![Core](https://img.shields.io/badge/Core-Rust%20%2B%20Python%20(NumPy)-d97706)
 ![Status](https://img.shields.io/badge/Trial-Binary%20Available-16a34a)
 
@@ -32,7 +32,7 @@ FastCAD 提供了一套经过真实大型施工图验证的自主 2D CAD 底座�
 
 | 核心能力 | 实测指标 / 规格 | 科研与工程价值 |
 | :--- | :--- | :--- |
-| **Lite 超大文件秒开** | **0.65 s – 1.49 s**（内核解析）/ **~2.8 s** 首屏出图 | 对比纯 `ezdxf` Full 模式（10–14 s）提速约 10 倍，缩放平移无卡顿 |
+| **Lite 超大文件秒开** | **0.65 s – 1.49 s**（内核解析）/ **~2.8 s** 首屏出图 | 对比原生 `ezdxf`（约 40 s）及 FastCAD Full 模式（30–35 s）提速约 25–30 倍，缩放平移无卡顿 |
 | **空间网格 OSNAP 捕捉** | **< 5 ms** | 大图下端点、中点、交点捕捉与对象追踪依然实时响应 |
 | **增量编辑与交互绘制** | **18–35 ms**（编辑）/ **13–28 ms**（绘制） | MOVE / ROTATE / STRETCH 局部脏更新，手感贴合 AutoCAD |
 | **内置自主 DWG 读写** | **R11/R12 – R2018**（`fastdwg-v2.pyd` 约 2.3 MB） | **零外部 ODA 依赖**，彻底规避商业版权与环境部署难题 |
@@ -52,9 +52,10 @@ FastCAD 采用严格解耦的**无头核心架构（Headless Core）**：`cad_co
 
 ## 试用版说明
 
-本仓库 **Releases** 提供 Windows 64 位编译版试用程序，方便老师与研究生直接验证真实性能：
-- **开放验证**：73 MB 大图秒开浏览、OSNAP 实时捕捉、天正图纸直开与预览、33 个基础绘图编辑命令、带水印 PDF 导出。
-- **试用限制**：试用包内置 30 天有效期，并限制无损补丁保存（DXF/DWG 回写）与完整批量 `EXPORTT3` 导出功能。如需完整课题评测，欢迎联系获取正式测试授权。
+本仓库目前预编译提供 Windows 64 位免安装试用程序，方便老师与研究生直接验证真实性能：
+- **试用期与节奏**：内置 **90 天（3 个月）** 完整功能试用期（前 14 天完全零打扰，14 天后约每 2 天弹出一次温和提示，点击确认即可继续正常使用）。
+- **开放功能**：73 MB 大图秒开浏览、OSNAP 实时捕捉、天正图纸直开/编辑与导出 T3、33 个基础绘图编辑命令、无损补丁保存与矢量 PDF 导出均完整开放。
+- **全平台支持（Linux / macOS 邮件申请）**：底层核心与双前端代码本身为**全平台架构（支持 Windows / Linux / macOS 及国产信创系统）**。如需 Linux、macOS 或其他平台的编译试用包，欢迎发送邮件至 `song4875343@126.com` / `sjohnsmithjohn42@gmail.com` 申请。
 
 ## 高校科研与产学研合作模式
 
